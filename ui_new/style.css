@@ -1,0 +1,641 @@
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap");
+
+@font-face {
+  font-family: "AgencyFB";
+  src: url(fonts/AGENCYB.TTF);
+}
+
+* {
+  user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  position: absolute;
+  width: 44.7222vmin;
+  height: 28.9815vmin;
+  transform: scale(1.5);
+
+  background: url(img/bg2.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: center center;
+  border-radius: 0.463vmin;
+}
+
+.container .logo {
+  position: absolute;
+  width: 3.7037vmin;
+  height: 3.7037vmin;
+  left: 1.1111vmin;
+  top: 1.1111vmin;
+
+  background: #55555569;
+}
+
+.container .title {
+  position: absolute;
+  width: 26.3889vmin;
+  height: 2.5926vmin;
+  left: 5.5704vmin;
+  top: 1.4815vmin;
+
+  font-family: "AgencyFB";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 3.3333vmin;
+  line-height: 3.9815vmin;
+  display: flex;
+  align-items: center;
+
+  color: #359e6a;
+}
+
+.container .title .subtitle {
+  position: absolute;
+  width: 26.3889vmin;
+  height: 2.5926vmin;
+  left: 3.6519vmin;
+
+  font-family: "AgencyFB";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 3.3333vmin;
+  line-height: 3.9815vmin;
+  display: flex;
+  align-items: center;
+
+  color: #ffffff;
+}
+
+.container .close {
+  position: absolute;
+  width: 5.2778vmin;
+  height: 2.5926vmin;
+  left: 38.4259vmin;
+  top: 1.0185vmin;
+
+  background: rgba(99, 99, 99, 0.3);
+}
+
+.container .close span {
+  position: absolute;
+  width: 2.963vmin;
+  height: 1.1111vmin;
+  left: 0.4778vmin;
+  top: 1.2185vmin;
+
+  font-family: "Chakra Petch";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.5741vmin;
+  line-height: 2.037vmin;
+  display: flex;
+  align-items: flex-end;
+  text-align: right;
+  letter-spacing: -0.04em;
+
+  color: #d8d8d8;
+}
+
+.container .close .closepng {
+  position: absolute;
+  width: 1.9444vmin;
+  height: 2.037vmin;
+  left: 3.2407vmin;
+  top: 0.2778vmin;
+}
+
+.container .close:hover {
+  cursor: pointer;
+}
+
+.container .details {
+  position: absolute;
+  width: 42.6852vmin;
+  height: 8.8889vmin;
+  left: 1.0185vmin;
+  top: 5.5556vmin;
+
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.container .details .logomusic {
+  position: absolute;
+  width: 6.9444vmin;
+  height: 6.9444vmin;
+  left: 0.8333vmin;
+  top: 0.9259vmin;
+}
+
+.container .details .point {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0vmin;
+  gap: 0.2778vmin;
+
+  position: absolute;
+  width: 0.5556vmin;
+  height: 0.5556vmin;
+  left: 9.6296vmin;
+  top: 1.9444vmin;
+
+  background: #ffffff;
+  box-shadow: 0vmin 0vmin 0.9259vmin rgba(255, 255, 255, 0.7);
+}
+
+.container .details span {
+  position: absolute;
+  width: 30vmin;
+  height: 1.0185vmin;
+  left: 10.7407vmin;
+  top: 1.6667vmin;
+
+  font-family: "Chakra Petch";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.3889vmin;
+  line-height: 1.8519vmin;
+
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.container .details .link {
+  position: absolute;
+  width: 32.037vmin;
+  height: 1.2037vmin;
+  left: 9.4444vmin;
+  top: 3.2407vmin;
+
+  background: rgba(99, 99, 99, 0.3);
+}
+
+.container .details .link span {
+  position: absolute;
+  width: 28vmin;
+  height: 0.6481vmin;
+  left: 0.2852vmin;
+  top: 0.0778vmin;
+
+  font-family: "Chakra Petch";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.7407vmin;
+  line-height: 0.9259vmin;
+
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.container .details .sec {
+  position: absolute;
+  width: 9vmin;
+  height: 1.4vmin;
+  left: 9.4444vmin;
+  top: 4.55vmin;
+
+  font-family: "Chakra Petch";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.9259vmin;
+  line-height: 1.4vmin;
+
+  color: #ffffff;
+}
+
+.container .details .bar {
+  position: absolute;
+  width: 32.037vmin;
+  height: 0.1852vmin;
+  left: 9.4444vmin;
+  top: 5.8333vmin;
+
+  background: rgba(99, 99, 99, 0.3);
+}
+
+.container .details .bar2 {
+  position: absolute;
+  width: 8.8889vmin;
+  height: 0.1852vmin;
+  left: 9.4444vmin;
+  top: 5.8333vmin;
+
+  background: #ffffff;
+}
+
+.container .details .control-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(99, 99, 99, 0.3);
+  transition: filter 0.1s ease, opacity 0.1s ease;
+}
+
+.container .details .control-btn.is-disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.container .details .control-btn:not(.is-disabled) {
+  filter: drop-shadow(0 0 0.5vmin rgba(53, 158, 106, 0.35));
+}
+
+.container .details .back {
+  position: absolute;
+  width: 3.7037vmin;
+  height: 1.1111vmin;
+  left: 9.4444vmin;
+  top: 6.7593vmin;
+}
+
+.container .details .back svg {
+  position: absolute;
+  width: 0.5556vmin;
+  height: 0.9259vmin;
+  top: 0.0926vmin;
+  left: 1.4815vmin;
+}
+
+.container .details .pause {
+  position: absolute;
+  width: 3.7037vmin;
+  height: 1.1111vmin;
+  left: 13.5185vmin;
+  top: 6.7593vmin;
+
+  border: 0.0926vmin solid #359e6a;
+  box-shadow: inset 0vmin 0vmin 0.9259vmin #359e6a;
+}
+
+.container .details .pause svg {
+  position: absolute;
+  width: 0.5556vmin;
+  height: 0.9259vmin;
+  left: 1.5741vmin;
+  top: 0.0926vmin;
+}
+
+.container .details .resume {
+  position: absolute;
+  width: 3.7037vmin;
+  height: 1.1111vmin;
+  left: 17.5926vmin;
+  top: 6.7593vmin;
+}
+
+.container .details .resume svg {
+  position: absolute;
+  width: 3.7037vmin;
+  height: 1.1111vmin;
+  left: 17.5926vmin;
+  top: 6.7593vmin;
+  transform: rotate(-180deg);
+}
+
+.container .details .skip {
+  position: absolute;
+  width: 3.7037vmin;
+  height: 1.1111vmin;
+  left: 17.5926vmin;
+  top: 6.7593vmin;
+}
+
+.container .details .skip svg {
+  position: absolute;
+  width: 0.5556vmin;
+  height: 0.9259vmin;
+  left: 1.5741vmin;
+  top: 0.0926vmin;
+  transform: rotate(-180deg);
+}
+
+.container .details .pause:hover,
+.container .details .resume:hover,
+.container .details .back:hover,
+.container .details .skip:hover {
+  cursor: pointer;
+}
+
+.container .details .volume {
+  position: absolute;
+  width: 9.2593vmin;
+  height: 0.1852vmin;
+  left: 25.7407vmin;
+  top: 7.2222vmin;
+
+  background: rgba(99, 99, 99, 0.3);
+  display: flex;
+  align-items: center;
+}
+
+.container .details .volume .volume-slider {
+  width: 100%;
+  height: 0.1852vmin;
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  outline: none;
+  cursor: pointer;
+}
+
+.container .details .volume .volume-slider::-webkit-slider-track {
+  width: 100%;
+  height: 0.1852vmin;
+  background: rgba(99, 99, 99, 0.3);
+  border-radius: 0.0926vmin;
+}
+
+.container .details .volume .volume-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 0.3704vmin;
+  height: 0.3704vmin;
+  background: #ffffff;
+  box-shadow: 0vmin 0vmin 0.9259vmin rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.container .details .volume .volume-slider::-moz-range-track {
+  width: 100%;
+  height: 0.1852vmin;
+  background: rgba(99, 99, 99, 0.3);
+  border-radius: 0.0926vmin;
+  border: none;
+}
+
+.container .details .volume .volume-slider::-moz-range-thumb {
+  width: 0.3704vmin;
+  height: 0.3704vmin;
+  background: #ffffff;
+  box-shadow: 0vmin 0vmin 0.9259vmin rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+}
+
+.container .details .volume svg {
+  position: absolute;
+  width: 1.0111vmin;
+  height: 0.9185vmin;
+  right: -1.1vmin;
+  top: -0.45vmin;
+}
+
+.point:hover {
+  cursor: pointer;
+}
+
+.container .waitings {
+  position: absolute;
+  width: 42.6852vmin;
+  height: 6.8519vmin;
+  left: 1.0185vmin;
+  top: 15.5556vmin;
+}
+
+.container .waitings .point {
+  position: absolute;
+  width: 0.3704vmin;
+  height: 0.3704vmin;
+  left: 0.2778vmin;
+  top: 0.1852vmin;
+
+  background: #ffffff;
+  box-shadow: 0vmin 0vmin 0.9259vmin rgba(255, 255, 255, 0.7);
+}
+
+.container .waitings .title {
+  position: absolute;
+  width: 4.9074vmin;
+  height: 0.6481vmin;
+  left: 0.9259vmin;
+  top: 0vmin;
+
+  font-family: "Chakra Petch";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.9259vmin;
+  line-height: 1.2037vmin;
+
+  color: #ffffff;
+}
+
+.container .waitings .itemcontainer {
+  position: absolute;
+  width: 42.6852vmin;
+  height: 7vmin;
+  left: 0vmin;
+  top: 1.2037vmin;
+
+
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(20.8vmin, 0fr));
+  grid-auto-rows: 5.6481vmin;
+  gap: .5vmin;
+
+  overflow: auto;
+  overflow-x: hidden;
+}
+
+.container .waitings .itemcontainer::-webkit-scrollbar {
+  width: 0.3vmin;
+}
+
+.container .waitings .itemcontainer::-webkit-scrollbar-track {
+  background: #359e6a17;
+}
+
+.container .waitings .itemcontainer::-webkit-scrollbar-thumb {
+  background: #359e6a;
+  border-radius: 0.25vmin;
+}
+
+.container .waitings .itemcontainer::-webkit-scrollbar-thumb:hover {
+  background: #4caf50;
+}
+
+.container .waitings .item {
+  width: 20.8vmin;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.container .waitings .item .itempng {
+  width: 4.6296vmin;
+  height: 4.6296vmin;
+  margin-left: 0.3704vmin;
+}
+
+.container .waitings .item .itempoint {
+  width: 0.3704vmin;
+  height: 0.3704vmin;
+
+  background: #ffffff;
+  box-shadow: 0vmin 0vmin 0.9259vmin rgba(255, 255, 255, 0.7);
+}
+
+.container .waitings .item .second-row {
+  margin-left: 0.5556vmin;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.2778vmin;
+}
+
+.container .waitings .item .second-row .item-title-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.3704vmin;
+}
+
+.container .waitings .item .item-title {
+  font-family: "Chakra Petch";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.9259vmin;
+  line-height: 1.2037vmin;
+
+  color: #ffffff;
+}
+
+.container .waitings .item .link {
+  width: 13.8vmin;
+  height: 1.2037vmin;
+  background: rgba(99, 99, 99, 0.3);
+  display: flex;
+
+  align-items: center;
+}
+
+.container .waitings .item .link span {
+  font-family: "Chakra Petch";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.7407vmin;
+
+  color: #ffffff;
+}
+
+.container .waitings .item .delete {
+
+  width: 6.6667vmin;
+  height: 1.5741vmin;
+
+  background: rgba(99, 99, 99, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+}
+
+.container .waitings .item .delete svg {
+  height: 1.2259vmin;
+  width: 1.2259vmin;
+}
+
+.container .waitings .item .delete span {
+  font-family: "Chakra Petch";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.9259vmin;
+  line-height: 1.2037vmin;
+
+  color: #ffffff;
+
+  text-shadow: 0vmin 0vmin 0.9259vmin rgba(255, 255, 255, 0.8);
+}
+
+.container .add-row {
+  position: absolute;
+  bottom: 1.1111vmin;
+  width: 42.6852vmin;
+  height: 3.1481vmin;
+  transform: translateX(-50%);
+  left: 50%;
+  display: flex;
+  flex-direction: row;
+  gap: 0.7407vmin;
+}
+
+.container .add-row .svg-in {
+  position: absolute;
+  width: 2.037vmin;
+  height: 2.037vmin;
+  left: 0.5556vmin;
+  transform: translateY(-50%);
+  top: 50%;
+}
+
+.container .add-row .add-url {
+  box-sizing: border-box;
+  width: 32.5vmin;
+  height: 3.1481vmin;
+  outline: none;
+  background: transparent;
+  border: 0.0926vmin solid #686868;
+  padding-left: 3vmin;
+  color: #D8D8D8;
+  font-size: 1.2037vmin;
+}
+
+.container .add-row input::placeholder {
+  color: #b9b9b9;
+}
+
+.container .add-row .add {
+
+  width: 9.4444vmin;
+  height: 3.1481vmin;
+
+  background: rgba(99, 99, 99, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+}
+
+.container .add-row .add svg {
+  height: 2.2222vmin;
+  width: 2.2222vmin;
+}
+
+.container .add-row .add span {
+  font-family: "Chakra Petch";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.5741vmin;
+  line-height: 1.2037vmin;
+
+  color: #ffffff;
+
+  text-shadow: 0vmin 0vmin 1.5741vmin rgba(255, 255, 255, 0.8);
+}
